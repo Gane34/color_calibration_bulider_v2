@@ -1,0 +1,7 @@
+{
+  "name": "Color Calibration Dataset Builder",
+  "description": "An application to capture images of color swatches under various lighting conditions to build a personalized dataset for color correction model training. Users can define true colors, capture photos, specify lighting, and export the final dataset.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
